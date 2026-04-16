@@ -1,0 +1,15 @@
+2026-04-16 16:01:04 INFO  base.BaseTest - Start test
+2026-04-16 16:01:11 INFO  tests.LoginTest - Start login test
+2026-04-16 16:05:19 INFO  base.BaseTest - Start test
+2026-04-16 16:05:27 INFO  tests.LoginTest - Start login test
+2026-04-16 16:09:25 INFO  base.BaseTest - Start test
+2026-04-16 16:09:32 INFO  tests.LoginTest - Start login test
+2026-04-16 16:26:11 INFO  base.BaseTest - Start test
+2026-04-16 16:27:44 INFO  base.BaseTest - Start test
+2026-04-16 16:27:51 INFO  tests.LoginTest - Start login test
+2026-04-16 16:27:51 INFO  pages.LoginPage - Perform login
+2026-04-16 16:27:51 INFO  pages.LoginPage - Enter user namestudent
+2026-04-16 16:27:51 INFO  pages.LoginPage - Enter passwordPassword1234
+2026-04-16 16:27:51 INFO  pages.LoginPage - Click on login btn
+2026-04-16 16:27:51 INFO  tests.LoginTest - end test
+2026-04-16 16:27:51 ERROR tests.LoginTest - Somthing wrong
